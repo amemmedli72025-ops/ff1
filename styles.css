@@ -20,9 +20,9 @@ body {
   font-family: "Red Hat Text", sans-serif;
   font-size: 14px;
   color: var(--white);
-  background: url("/image4/pattern-hills.svg") center bottom / 100% auto
+  background: url("image4/pattern-hills.svg") center bottom / 100% auto
       no-repeat,
-    url("/image4/bg-stars.svg") center top / cover no-repeat,
+    url("image4/bg-stars.svg") center top / cover no-repeat,
     linear-gradient(var(--slate-900), var(--slate-800));
 }
 
